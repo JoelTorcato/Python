@@ -1,0 +1,1 @@
+# Tuples are similar to lists but are immutable.
