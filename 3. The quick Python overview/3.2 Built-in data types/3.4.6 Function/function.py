@@ -17,6 +17,13 @@ def second_function (x, y = 1, z = 1):
 print(second_function(3, z = 4)) # 21
 
 def third_function (x, y = 1, z = 1, *tup): # With a *, this collects all extra positional arguments into a tuple.
-  print((x, y, z) + tup)
+  return (x, y, z) + tup
 
 print(third_function(2)) # (2, 1, 1)
+print(third_function(1, 2, 3, 4, 5, 6, 7, 8, 9)) # (1, 2, 3, 4, 5, 6, 7, 8, 9)
+
+def fourth_function(x, y = 1, z = 1, **kwargs): # With **, this collects all extra keyword arguments into a dictionary.
+  return x, y, z, kwargs
+
+print(fourth_function(1, 2, m = 5, n = 9, z = 3)) # (1, 2, 3 {'m': 5, 'n': 9})
+
